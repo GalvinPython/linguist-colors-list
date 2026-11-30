@@ -526,6 +526,9 @@ export const linguistData: ColorRoot = {
     "DenizenScript": {
         "color": "#FBEE96"
     },
+    "Device Modeling Language": {
+        "color": "#0068B5"
+    },
     "Dhall": {
         "color": "#dfafff"
     },
@@ -1460,7 +1463,7 @@ export const linguistData: ColorRoot = {
         "color": "#87AED7"
     },
     "Nextflow": {
-        "color": "#3ac486"
+        "color": "#0DC09D"
     },
     "Nginx": {
         "color": "#009639"
@@ -1611,6 +1614,9 @@ export const linguistData: ColorRoot = {
     },
     "PHP": {
         "color": "#4F5D95"
+    },
+    "PL/I": {
+        "color": "#0f62fe"
     },
     "PLSQL": {
         "color": "#dad8d8"
@@ -2038,11 +2044,20 @@ export const linguistData: ColorRoot = {
     "Sieve": {
         "color": "#ededed"
     },
+    "Silverstripe Templates": {
+        "color": "#005AE1"
+    },
     "Simple File Verification": {
         "color": "#C9BFED"
     },
     "Singularity": {
         "color": "#64E6AD"
+    },
+    "Skip": {
+        "color": "#9b278f"
+    },
+    "Skript": {
+        "color": "#FF9800"
     },
     "Slang": {
         "color": "#1fbec9"
