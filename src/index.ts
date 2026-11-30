@@ -517,6 +517,9 @@ export const linguistData: ColorRoot = {
     "Daslang": {
         "color": "#d3d3d3"
     },
+    "DataFlex": {
+        "color": "#ff5f1f"
+    },
     "DataWeave": {
         "color": "#003a52"
     },
@@ -1305,6 +1308,9 @@ export const linguistData: ColorRoot = {
     },
     "Mako": {
         "color": "#7e858d"
+    },
+    "Maple": {
+        "color": "#00476d"
     },
     "Markdown": {
         "color": "#083fa1"
@@ -2343,6 +2349,9 @@ export const linguistData: ColorRoot = {
     },
     "Vim script": {
         "color": "#199f4b"
+    },
+    "Vim9 Script": {
+        "color": "#007030"
     },
     "Visual Basic .NET": {
         "color": "#945db7"
