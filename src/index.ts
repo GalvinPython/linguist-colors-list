@@ -298,6 +298,9 @@ export const linguistData: ColorRoot = {
     "CLIPS": {
         "color": "#00A300"
     },
+    "CLLE": {
+        "color": "#00C0C0"
+    },
     "CMake": {
         "color": "#DA3434"
     },
