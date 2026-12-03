@@ -298,6 +298,9 @@ export const linguistData: ColorRoot = {
     "CLIPS": {
         "color": "#00A300"
     },
+    "CLLE": {
+        "color": "#00C0C0"
+    },
     "CMake": {
         "color": "#DA3434"
     },
@@ -516,6 +519,9 @@ export const linguistData: ColorRoot = {
     },
     "Daslang": {
         "color": "#d3d3d3"
+    },
+    "DataFlex": {
+        "color": "#ff5f1f"
     },
     "DataWeave": {
         "color": "#003a52"
@@ -873,6 +879,9 @@ export const linguistData: ColorRoot = {
     },
     "HIP": {
         "color": "#4F3A4F"
+    },
+    "HLASM": {
+        "color": "#2ba84a"
     },
     "HLSL": {
         "color": "#aace60"
@@ -1258,6 +1267,9 @@ export const linguistData: ColorRoot = {
     "Luau": {
         "color": "#00A2FF"
     },
+    "Lumerical Script": {
+        "color": "#ededed"
+    },
     "M": {
         "color": "#ededed"
     },
@@ -1305,6 +1317,9 @@ export const linguistData: ColorRoot = {
     },
     "Mako": {
         "color": "#7e858d"
+    },
+    "Maple": {
+        "color": "#00476d"
     },
     "Markdown": {
         "color": "#083fa1"
@@ -2054,7 +2069,7 @@ export const linguistData: ColorRoot = {
         "color": "#64E6AD"
     },
     "Skip": {
-        "color": "#9b278f"
+        "color": "#dea584"
     },
     "Skript": {
         "color": "#FF9800"
@@ -2332,6 +2347,9 @@ export const linguistData: ColorRoot = {
     "Verse": {
         "color": "#518ef8"
     },
+    "Veryl": {
+        "color": "#27a357"
+    },
     "Vespa Schema Definition": {
         "color": "#61D790"
     },
@@ -2343,6 +2361,9 @@ export const linguistData: ColorRoot = {
     },
     "Vim script": {
         "color": "#199f4b"
+    },
+    "Vim9 Script": {
+        "color": "#007030"
     },
     "Visual Basic .NET": {
         "color": "#945db7"
@@ -2530,6 +2551,9 @@ export const linguistData: ColorRoot = {
     "edn": {
         "color": "#ededed"
     },
+    "env-spec": {
+        "color": "#f59956"
+    },
     "fish": {
         "color": "#4aae47"
     },
@@ -2544,6 +2568,9 @@ export const linguistData: ColorRoot = {
     },
     "kvlang": {
         "color": "#1da6e0"
+    },
+    "lsFusion": {
+        "color": "#2DC1F7"
     },
     "mIRC Script": {
         "color": "#3d57c3"
